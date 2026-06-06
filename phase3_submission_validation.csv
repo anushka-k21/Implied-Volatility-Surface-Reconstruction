@@ -1,0 +1,7 @@
+check,passed,detail
+no_nan,True,0
+no_inf,True,0
+no_negative,True,0
+reasonable_range,True,"[0.0786,5.0000]"
+expected_row_count,True,5460
+no_duplicate_ids,True,0
